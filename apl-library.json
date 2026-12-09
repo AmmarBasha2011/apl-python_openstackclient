@@ -1,20 +1,20 @@
 {
-  "name": "python_openstackclient",
-  "package": "python-openstackclient",
-  "version": "1.0.0",
-  "title": "مكتبة python_openstackclient — مكتبة openstackclient للغة APL للغة APL",
-  "description": "مكتبة openstackclient للغة APL. كلمات عربية للغة APL تلف حزمة openstackclient.",
-  "entry": "python_openstackclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-openstackclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_openstackclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_openstackclient"
+ "name": "python_openstackclient",
+ "package": "python-openstackclient",
+ "version": "1.0.0",
+ "title": "مكتبة python_openstackclient للغة APL",
+ "description": "مكتبة openstackclient للغة APL. كلمات عربية للغة APL تلف حزمة openstackclient.",
+ "entry": "python_openstackclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-openstackclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_openstackclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_openstackclient"
 }
